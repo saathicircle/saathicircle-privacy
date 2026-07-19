@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SaathiCircle</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --purple: #6C47FF;
+      --purple-light: #f0edff;
+      --ink: #1a1a2e;
+      --ink-soft: #374151;
+      --ink-muted: #6b7280;
+      --border: #e5e7eb;
+      --bg: #fafaf9;
+      --white: #ffffff;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont,
+        'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink-soft);
+      line-height: 1.7;
+      font-size: 17px;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 0;
+    }
+
+    .header-inner {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-mark {
+      width: 44px;
+      height: 44px;
+      background: var(--purple);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .logo-text {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.3px;
+    }
+
+    .logo-sub {
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-weight: 400;
+      margin-top: 1px;
+    }
+
+    main {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    .hero {
+      background: var(--purple-light);
+      border-radius: 16px;
+      padding: 36px 32px;
+      margin-bottom: 48px;
+      border-left: 4px solid var(--purple);
+    }
+
+    .hero h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.5px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: var(--ink-soft);
+      font-size: 16px;
+      margin: 0;
+    }
+
+    .updated {
+      display: inline-block;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-top: 14px;
+    }
+
+    section {
+      margin-bottom: 44px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2 .icon {
+      font-size: 18px;
+    }
+
+    p {
+      margin-bottom: 14px;
+      color: var(--ink-soft);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 10px 0 14px 0;
+      padding-left: 0;
+      list-style: none;
+    }
+
+    ul li {
+      padding: 8px 0 8px 28px;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+      color: var(--ink-soft);
+    }
+
+    ul li:last-child {
+      border-bottom: none;
+    }
+
+    ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--purple);
+      font-weight: 700;
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 15px;
+    }
+
+    .data-table th {
+      background: var(--purple-light);
+      color: var(--ink);
+      font-weight: 700;
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 2px solid var(--purple);
+    }
+
+    .data-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .data-table tr:nth-child(even) td {
+      background: #fafafa;
+    }
+
+    .highlight-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 16px 0;
+    }
+
+    .highlight-box.important {
+      border-color: var(--purple);
+      background: var(--purple-light);
+    }
+
+    .highlight-box p {
+      margin: 0;
+      font-size: 15px;
+    }
+
+    .contact-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .contact-icon {
+      font-size: 28px;
+      flex-shrink: 0;
+    }
+
+    .contact-info strong {
+      display: block;
+      color: var(--ink);
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+
+    .contact-info a {
+      color: var(--purple);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--ink-muted);
+      background: var(--white);
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 24px 20px;
+      }
+      .hero h1 {
+        font-size: 22px;
+      }
+      main {
+        padding: 32px 16px 60px;
+      }
+      .data-table {
+        font-size: 13px;
+      }
+      .data-table th,
+      .data-table td {
+        padding: 10px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo-mark">🌸</div>
+      <div>
+        <div class="logo-text">SaathiCircle</div>
+        <div class="logo-sub">Family &amp; Wellness App</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="hero">
+      <h1>Privacy Policy</h1>
+      <p>
+        SaathiCircle is built for seniors and their families.
+        We collect only what is needed to make the app work,
+        store it securely, and never sell it to anyone.
+        This page explains exactly what we collect, why, and
+        how you can delete it.
+      </p>
+      <span class="updated">Last updated: July 2026</span>
+    </div>
+
+    <!-- 1. Who We Are -->
+    <section>
+      <h2><span class="icon">👋</span> Who We Are</h2>
+      <p>
+        SaathiCircle is a family communication and wellness
+        app designed specifically for South Asian seniors aged
+        60 and above. It allows family members to stay
+        connected through messages, voice calls, video calls,
+        and shared moments — all within a trusted, private
+        family circle.
+      </p>
+      <p>
+        For privacy questions, please contact us at the
+        address listed at the bottom of this page.
+      </p>
+    </section>
+
+    <!-- 2. What We Collect -->
+    <section>
+      <h2><span class="icon">📋</span> What We Collect</h2>
+      <p>
+        We collect the minimum information needed to provide
+        the app's features. Here is a clear breakdown:
+      </p>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Information</th>
+            <th>Why We Collect It</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Phone number</strong></td>
+            <td>To verify your identity and allow family members to find you. Used for sign-in only — never shown publicly.</td>
+          </tr>
+          <tr>
+            <td><strong>Full name</strong></td>
+            <td>To identify you to your family circle members.</td>
+          </tr>
+          <tr>
+            <td><strong>Profile photo</strong></td>
+            <td>Optional. Shown only to your family circle members.</td>
+          </tr>
+          <tr>
+            <td><strong>Date of birth</strong></td>
+            <td>To enable birthday reminders for your family circle. Not shared outside your circle.</td>
+          </tr>
+          <tr>
+            <td><strong>Gender</strong></td>
+            <td>Used to personalise greetings within the app.</td>
+          </tr>
+          <tr>
+            <td><strong>Emergency contact</strong></td>
+            <td>Name and phone number of one trusted person. Used only when you press the SOS button.</td>
+          </tr>
+          <tr>
+            <td><strong>Location (SOS only)</strong></td>
+            <td>Your GPS location is shared with your emergency contact only when you press the SOS button. We do not track your location at any other time.</td>
+          </tr>
+          <tr>
+            <td><strong>Messages and voice notes</strong></td>
+            <td>Text messages, voice recordings, and photos sent within your family circle. Stored securely and visible only to circle members.</td>
+          </tr>
+          <tr>
+            <td><strong>Call records</strong></td>
+            <td>A record of voice and video calls (who called, when, duration). Used to show call history in your chat.</td>
+          </tr>
+          <tr>
+            <td><strong>Device push token</strong></td>
+            <td>A unique code that allows us to send you notifications about messages and calls. Not linked to any personal data.</td>
+          </tr>
+          <tr>
+            <td><strong>Language preference</strong></td>
+            <td>English, Hindi, or Gujarati. Used to display the app in your chosen language.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="highlight-box important">
+        <p>
+          <strong>We do not collect:</strong> browsing history,
+          contacts list, advertising identifiers, precise
+          location outside SOS events, or any data from other
+          apps on your device.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. How We Store Your Data -->
+    <section>
+      <h2><span class="icon">🔒</span> How We Store Your Data</h2>
+      <p>
+        Your data is stored on Supabase, a secure cloud
+        database hosted in the United States. All data is
+        encrypted in transit (HTTPS/TLS) and at rest.
+      </p>
+      <ul>
+        <li>
+          Your session token is stored in your device's
+          secure hardware-backed storage (Android Keystore),
+          not in plain text files.
+        </li>
+        <li>
+          Voice notes and photos are stored in a private
+          cloud storage bucket accessible only to your
+          family circle members.
+        </li>
+        <li>
+          Your location during an SOS event is transmitted
+          directly to your emergency contact and is not
+          stored permanently.
+        </li>
+        <li>
+          All API requests pass through a secure gateway
+          that verifies your identity before accessing
+          any data.
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4. Who Can See Your Data -->
+    <section>
+      <h2><span class="icon">👁️</span> Who Can See Your Data</h2>
+
+      <div class="highlight-box">
+        <p>
+          <strong>Your family circle members</strong> can see
+          your name, profile photo, messages, voice notes,
+          photos, call history, and online status within the
+          app.
+        </p>
+      </div>
+
+      <p style="margin-top: 16px;">
+        <strong>We do not sell, rent, or share your personal
+        data with any third party for advertising or
+        marketing purposes. Ever.</strong>
+      </p>
+
+      <p>
+        We use the following trusted service providers to
+        operate the app. They process data only as necessary
+        to provide their service:
+      </p>
+
+      <ul>
+        <li>
+          <strong>Supabase</strong> — database and
+          authentication (United States)
+        </li>
+        <li>
+          <strong>Twilio</strong> — SMS delivery for
+          one-time login codes only
+        </li>
+        <li>
+          <strong>LiveKit</strong> — voice and video call
+          infrastructure. Audio and video streams pass
+          through LiveKit's servers and are not recorded.
+        </li>
+        <li>
+          <strong>Cloudflare</strong> — our API gateway,
+          which routes requests securely between the app
+          and our database
+        </li>
+      </ul>
+
+      <p>
+        We may disclose your information if required by law
+        or to protect the safety of our users. We will
+        notify you if legally permitted to do so.
+      </p>
+    </section>
+
+    <!-- 5. SOS Feature -->
+    <section>
+      <h2><span class="icon">🆘</span> SOS Emergency Feature</h2>
+      <p>
+        When you press the SOS button, the app:
+      </p>
+      <ul>
+        <li>
+          Requests your current GPS location from your device
+        </li>
+        <li>
+          Sends an alert with your name and location
+          (if available) to your designated emergency contact
+        </li>
+        <li>
+          If location is unavailable, sends the alert
+          without coordinates
+        </li>
+      </ul>
+      <p>
+        Your location is used only for this single SOS event
+        and is not stored in our database or tracked
+        at any other time.
+      </p>
+    </section>
+
+    <!-- 6. Voice and Video Calls -->
+    <section>
+      <h2><span class="icon">📞</span> Voice and Video Calls</h2>
+      <p>
+        Voice and video calls are connected through LiveKit's
+        WebRTC infrastructure. This means your audio and
+        video travel peer-to-peer through LiveKit's servers.
+      </p>
+      <ul>
+        <li>Calls are not recorded by SaathiCircle</li>
+        <li>
+          Call metadata (who called, when, duration) is
+          stored so you can see your call history
+        </li>
+        <li>
+          Your camera and microphone are accessed only
+          during active calls and require your permission
+        </li>
+      </ul>
+    </section>
+
+    <!-- 7. Children -->
+    <section>
+      <h2><span class="icon">👶</span> Children's Privacy</h2>
+      <p>
+        SaathiCircle is designed for adults aged 18 and
+        above. We do not knowingly collect personal
+        information from anyone under 18. If you believe
+        a child has provided us with personal data, please
+        contact us and we will delete it promptly.
+      </p>
+    </section>
+
+    <!-- 8. Your Rights -->
+    <section>
+      <h2><span class="icon">✅</span> Your Rights</h2>
+      <p>You have the right to:</p>
+      <ul>
+        <li>
+          <strong>Access</strong> your personal data —
+          contact us and we will provide a copy
+        </li>
+        <li>
+          <strong>Correct</strong> your data — update your
+          name, photo, and other details directly in the app
+          under Settings
+        </li>
+        <li>
+          <strong>Delete</strong> your account and all
+          associated data — go to Settings → Privacy →
+          Delete Account. This permanently removes your
+          profile, messages, voice notes, photos, and
+          call history from our servers.
+        </li>
+        <li>
+          <strong>Withdraw consent</strong> — you can stop
+          using the app at any time. Deleting your account
+          removes all data we hold about you.
+        </li>
+      </ul>
+      <div class="highlight-box important">
+        <p>
+          <strong>Account deletion is permanent.</strong>
+          Once deleted, your data cannot be recovered.
+          Your family circle members will no longer be able
+          to see your profile or messages.
+        </p>
+      </div>
+    </section>
+
+    <!-- 9. Data Retention -->
+    <section>
+      <h2><span class="icon">🗓️</span> How Long We Keep Your Data</h2>
+      <p>
+        We keep your data for as long as your account is
+        active. When you delete your account:
+      </p>
+      <ul>
+        <li>
+          Your profile, name, photo, and personal details
+          are deleted immediately
+        </li>
+        <li>
+          Your messages and voice notes are deleted
+          from our servers within 30 days
+        </li>
+        <li>
+          Your phone number is removed from our
+          authentication records within 30 days
+        </li>
+        <li>
+          Anonymised usage statistics (no personal data)
+          may be retained for up to 12 months
+        </li>
+      </ul>
+    </section>
+
+    <!-- 10. Changes -->
+    <section>
+      <h2><span class="icon">📝</span> Changes to This Policy</h2>
+      <p>
+        We may update this privacy policy from time to time.
+        When we make significant changes, we will notify you
+        through the app. The date at the top of this page
+        shows when it was last updated.
+      </p>
+      <p>
+        Continued use of SaathiCircle after changes are
+        posted means you accept the updated policy.
+      </p>
+    </section>
+
+    <!-- 11. Contact -->
+    <section>
+      <h2><span class="icon">✉️</span> Contact Us</h2>
+      <p>
+        If you have any questions about this privacy policy
+        or how your data is handled, please contact us:
+      </p>
+      <div class="contact-card">
+        <div class="contact-icon">📧</div>
+        <div class="contact-info">
+          <strong>SaathiCircle Privacy Team</strong>
+          <a href="mailto:circlesaathi@gmail.com">
+            circlesaathi@gmail.com
+          </a>
+          <p style="margin-top: 6px; font-size: 14px;
+            color: var(--ink-muted);">
+            We aim to respond to all privacy enquiries
+            within 5 business days.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 SaathiCircle. All rights reserved.</p>
+    <p style="margin-top: 6px;">
+      This privacy policy applies to the SaathiCircle
+      mobile application for Android and iOS.
+    </p>
+  </footer>
+
+</body>
+</html>
